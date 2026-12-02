@@ -1,0 +1,2 @@
+// Compatibility entry: account-backed API transport lives with account effects.
+#load "account.coax";
